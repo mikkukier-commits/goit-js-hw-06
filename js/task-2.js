@@ -13,7 +13,7 @@ class Storage {
         this.#items.push(newItem);
     }
 
-    removeItem(item) {
+    removeItem(itemToRemove) {
         this.#items = this.#items.filter(item => item !== itemToRemove);
     }
 }
